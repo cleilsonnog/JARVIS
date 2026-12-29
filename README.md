@@ -3,7 +3,7 @@
 
 Assistente pessoal com IA inspirado no JARVIS do Homem de Ferro, com voz, visão, lembretes e integrações. Funciona no navegador e como PWA no celular.
 
-**Live:** [cleilsonagente.duckdns.org](https://cleilsonagente.duckdns.org)
+**Live:** [jarvis.nogueiradev.com](https://jarvis.nogueiradev.com)
 
 ## Funcionalidades
 

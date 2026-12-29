@@ -7,7 +7,7 @@
 # Requirements: commit + push first (the VPS deploys origin/main, not your working tree).
 set -euo pipefail
 
-HOST="${JARVIS_DEPLOY_HOST:-jarvis@212.56.33.113}"
+HOST="${JARVIS_DEPLOY_HOST:-jarvis@189.73.132.221}"
 APP_DIR="${JARVIS_APP_DIR:-JARVIS}"   # relative to the remote user's home
 BRANCH="main"
 
